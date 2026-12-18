@@ -1,9 +1,11 @@
 manifestVersion: 1
 id: karamble-devtest-dcrpulse
+storage:
+  dataRoot: data
 name: Decred Pulse
 tagline: Full Decred node with watch-only wallet and database-free block explorer
 category: crypto
-version: "1.0.3"
+version: "1.0.3-patch.1"
 port: 8735
 icon: https://raw.githubusercontent.com/karamble/karambles-umbrel-devtest/master/karamble-devtest-dcrpulse/images/dcrpulse.svg
 description: |-
@@ -36,7 +38,8 @@ gallery:
   - https://raw.githubusercontent.com/karamble/karambles-umbrel-devtest/master/karamble-devtest-dcrpulse/images/screenshot_2.jpg
   - https://raw.githubusercontent.com/karamble/karambles-umbrel-devtest/master/karamble-devtest-dcrpulse/images/screenshot_3.jpg
 dependencies: []
-releaseNotes: ""
+releaseNotes: >-
+  This update adds support for new storage management and configuration options being introduced with umbrelOS 2.0.
 path: ""
 defaultUsername: ""
 defaultPassword: ""
